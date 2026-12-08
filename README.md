@@ -2,7 +2,7 @@
 A statistical analysis on home field advantage in the NFL this century. 
 
 ## Contents
-- `Holman_Home_Field_Advantage.ipynb`: analysis notebook (R kernel)
+- `James_Holman_Home_Field_Advantage.ipynb`: analysis notebook (R kernel)
 - `games.csv`: NFL schedule data from nflverse (https://github.com/nflverse/nfldata)
 
 ## How to run
